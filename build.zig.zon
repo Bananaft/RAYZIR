@@ -1,0 +1,24 @@
+.{
+    .name = .rayzir,
+    .version = "0.0.0",
+    .fingerprint = 0x161f91fa3cab792f,
+    .minimum_zig_version = "0.15.1",
+    .dependencies = .{
+        .raylib = .{
+            .url = "git+https://github.com/raysan5/raylib?ref=master#77297277524d4239034eb9fe7a09c82eb2965e5b",
+            .hash = "raylib-5.6.0-dev-whq8uBYbywRRPings35Ex7AjOkKZpt_Er0NU8QNLu5vW",
+        },
+        .raygui = .{
+            .url = "git+https://github.com/raysan5/raygui#546b4bacf4718d63899bcec58eb4f58acf60cc52",
+            .hash = "N-V-__8AALMbbwDmH534hd8vHnF5ISOaLbXyBp9WkHr4Clx9",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        // For example...
+        //"LICENSE",
+        //"README.md",
+    },
+}
